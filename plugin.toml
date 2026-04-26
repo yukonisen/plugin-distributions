@@ -1,0 +1,43 @@
+id = "io.nightfish.potatolib"
+name = "土豆文库"
+author = "NightFish"
+categories = ["novel"]
+summary = "土豆文库数据源"
+is_nsfw = false
+
+description = """
+土豆文库数据源现已上线。
+
+作为 LightNovelReader 的第一个插件以及官方数据源，土豆文库可以提供各种类型的小说阅读。
+现开放征文活动 —— 提供你的各种文学作品，它将以你指定的许可协议征集到作品库中，并有机会在土豆文库中展示与阅读！
+征集时间：长期
+征集方式：联系 NightFish 或群组管理员了解详情。
+"""
+
+target_api = 2
+languages = ["zh-CN"]
+copyright = "© 2026 Nariko"
+
+[release]
+version_name = "1.0"
+version_code = 1
+changelog = """
+1. 为插件新增了图标。
+"""
+
+[release.download]
+file = "plugin-debug.apk.lnrp"
+output_file = "plugin-debug.apk.lnrp"
+sha1 = "c9968d6f77b616346ff77988732e4d49408e844f"
+
+[privacy]
+data_keys = ["network_access"]
+notes = ""
+
+[links]
+homepage = "https://library.curiousers.org/"
+
+[assets]
+icon = "icon.png"
+banner = "banner.png"
+screenshots = ["screenshot_1.png","screenshot_2.png"]
